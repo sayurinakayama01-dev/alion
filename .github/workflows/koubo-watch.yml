@@ -1,0 +1,30 @@
+name: Koubo Watch (METI Kyushu / SMRJ)
+
+on:
+  schedule:
+    - cron: '0 0 * * 1-5'  # 平日 00:00 UTC = 09:00 JST
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run check script
+        run: python3 scripts/check_koubo.py
+
+      - name: Commit state
+        run: |
+          git config user.name "koubo-watch-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add koubo_state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "update koubo state $(date -u +%Y-%m-%d)"
+            git push
+          else
+            echo "No changes to commit"
+          fi
