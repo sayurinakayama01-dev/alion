@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-10T12:02:59Z",
+  "last_checked": "2026-12-11T12:49:16Z",
   "sources": {
     "meti_kyushu": {
       "items": [
@@ -53,6 +53,11 @@
     "smrj": {
       "items": [
         {
+          "title": "令和9年度に向けた海外展開支援に係る中小企業アドバイザーの募集［中小機構からスポットで業務を受ける専門家］",
+          "url": "https://www.smrj.go.jp/procurement/solicitation/qsktgp000000ltio.html",
+          "note": "公告日： 2026年12月11日 受付期間締切日： 2026年12月24日"
+        },
+        {
           "title": "令和9年度「中小企業アドバイザー（事業承継・引継ぎ支援）」の募集（中小企業事業承継・引継ぎ支援全国本部：登録型）",
           "url": "https://www.smrj.go.jp/procurement/solicitation/qsktgp000000n4pj.html",
           "note": "公告日： 2026年12月4日 受付期間締切日： 2027年1月12日"
@@ -76,11 +81,6 @@
           "title": "令和9年度 中小企業アドバイザー（事業承継・引継ぎ支援）募集（北陸本部・近畿本部・中国本部）",
           "url": "https://www.smrj.go.jp/procurement/solicitation/qsktgp000000k4ml.html",
           "note": "公告日： 2026年11月25日 受付期間締切日： 2027年1月26日"
-        },
-        {
-          "title": "令和9年度 中小企業アドバイザー（経営支援）募集",
-          "url": "https://www.smrj.go.jp/procurement/solicitation/qsktgp000000iu9p.html",
-          "note": "公告日： 2026年11月16日 受付期間締切日： 2026年12月10日"
         },
         {
           "title": "令和9年度 事業再生プロジェクトマネージャーの募集（中小企業活性化全国本部）",
