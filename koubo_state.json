@@ -1,8 +1,13 @@
 {
-  "last_checked": "2026-12-14T11:34:45Z",
+  "last_checked": "2026-12-15T17:38:52Z",
   "sources": {
     "meti_kyushu": {
       "items": [
+        {
+          "title": "（衛星データビジネス公開マッチング事業）衛星データを活用したソリューション提案を募集します",
+          "url": "https://www.kyushu.meti.go.jp/support/2612/261215_1.html",
+          "note": "2026年12月15日～2027年01月15日"
+        },
         {
           "title": "中小企業省力化投資補助金（第9回）の申請受付が開始されました（補助金事務局）",
           "url": "https://shoryokuka.smrj.go.jp/ippan/",
