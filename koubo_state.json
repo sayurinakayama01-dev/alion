@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-15T17:38:52Z",
+  "last_checked": "2026-12-16T10:35:25Z",
   "sources": {
     "meti_kyushu": {
       "items": [
@@ -27,21 +27,6 @@
           "title": "令和9年度中小企業・小規模事業者ワンストップ総合支援事業「よろず支援拠点におけるチーフコーディネーター」の公募を行います（福岡県、佐賀県、長崎県、大分県、鹿児島県）",
           "url": "https://www.kyushu.meti.go.jp/support/2611/261109_1.html",
           "note": "2026年11月09日～2026年12月21日"
-        },
-        {
-          "title": "小規模事業者持続化補助金【一般型・通常枠】（第20回）の申請受付が開始されました（中小企業庁）",
-          "url": "https://www.chusho.meti.go.jp/koukai/hojyokin/kobo/2026/261105001.html",
-          "note": "2026年11月05日～2026年12月15日"
-        },
-        {
-          "title": "小規模事業者持続化補助金【創業型】（第4回）の申請受付が開始されました（中小企業庁）",
-          "url": "https://www.chusho.meti.go.jp/koukai/hojyokin/kobo/2026/261105002.html",
-          "note": "2026年11月05日～2026年12月15日"
-        },
-        {
-          "title": "小規模事業者持続化補助金【一般型・災害支援枠】（令和8年熊本地震）第２次の申請受付が開始されました（中小企業庁）",
-          "url": "https://www.chusho.meti.go.jp/koukai/hojyokin/kobo/2026/261102001.html",
-          "note": "2026年11月02日～2026年12月15日"
         },
         {
           "title": "令和8年度中心市街地・商店街等診断・サポート事業の申請受付及び募集を開始しました",
@@ -91,6 +76,11 @@
           "title": "令和9年度 事業再生プロジェクトマネージャーの募集（中小企業活性化全国本部）",
           "url": "https://www.smrj.go.jp/procurement/solicitation/qsktgp000000gv2f.html",
           "note": "公告日： 2026年11月12日 受付期間締切日： 2027年1月15日"
+        },
+        {
+          "title": "クリエイション・コア名古屋の賃貸に関する公告",
+          "url": "https://www.smrj.go.jp/incubation/solicitation/c7moap000000clny.html",
+          "note": "公告日： 2026年12月16日 受付期間締切日： 2027年1月8日"
         },
         {
           "title": "浜松イノベーションキューブ（HI-Cube）の賃貸に関する公告",
