@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-18T03:12:36Z",
+  "last_checked": "2026-12-21T03:08:32Z",
   "sources": {
     "meti_kyushu": {
       "items": [
@@ -42,6 +42,11 @@
     },
     "smrj": {
       "items": [
+        {
+          "title": "令和9年度 シニア中小企業アドバイザー（経営支援） 九州本部",
+          "url": "https://www.smrj.go.jp/procurement/solicitation/hhka2000000024iv.html",
+          "note": "公告日： 2026年12月21日 受付期間締切日： 2027年1月22日"
+        },
         {
           "title": "令和9年度 マッチング支援に係る中小企業アドバイザーの公募について（北陸本部）",
           "url": "https://www.smrj.go.jp/procurement/solicitation/hhka200000001ah2.html",
@@ -91,11 +96,6 @@
           "title": "クリエイション・コア名古屋の賃貸に関する公告",
           "url": "https://www.smrj.go.jp/incubation/solicitation/c7moap000000clny.html",
           "note": "公告日： 2026年12月16日 受付期間締切日： 2027年1月8日"
-        },
-        {
-          "title": "浜松イノベーションキューブ（HI-Cube）の賃貸に関する公告",
-          "url": "https://www.smrj.go.jp/incubation/solicitation/frr94k000002xi14.html",
-          "note": "公告日： 2026年12月1日 受付期間締切日： 2026年12月18日"
         }
       ]
     }
